@@ -2,6 +2,8 @@
 
 İki turtlesim penceresi kt1 ve kt2 isim alanlarında açılır. Her kaplumbağa kendi daire_param düğümünden farklı hız alır.
 
+Dönüş hızları `config/iki_kaplumbaga.yaml` dosyasından okunur. İleri hızları `hiz1` ve `hiz2` argümanlarıyla değiştirilebilir.
+
 ## Derleme
 
 Paketi çalışma alanının src klasörüne koyduktan sonra:
