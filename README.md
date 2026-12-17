@@ -33,3 +33,7 @@ rqt_graph
 ```
 
 Grafikte topic isimlerini de görmek için açılır menüden `Nodes/Topics (all)` seçilir. Programı durdurmak için launch terminalinde Ctrl+C kullanılır.
+
+## rqt_graph
+
+![İki kaplumbağanın düğüm ve topic bağlantıları](rqt_graph.png)
